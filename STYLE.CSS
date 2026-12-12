@@ -1,0 +1,395 @@
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #edf2ff;
+    color: #101b35;
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+
+.resume-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.header {
+    background: linear-gradient(
+        120deg,
+        #082b68,
+        #0757b8
+    );
+
+    color: white;
+    min-height: 250px;
+    padding: 25px 8%;
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* PROFILE PHOTO */
+
+.profile-photo {
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+    border: 7px solid white;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HEADER CONTENT */
+
+.header-content {
+    border-left: 2px solid white;
+    padding-left: 45px;
+    flex: 1;
+}
+
+.header-content h1 {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.header-content p {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.separator {
+    margin: 0 15px;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 3px solid white;
+    border-radius: 50%;
+
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: white;
+    color: #0757b8;
+    transform: translateY(-5px);
+}
+
+/* RESUME SECTIONS */
+
+.resume-section {
+    background: white;
+    border: 1px solid #dce3f0;
+    border-radius: 18px;
+
+    min-height: 125px;
+    margin-top: 25px;
+    padding: 18px 35px;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    box-shadow: 0 3px 6px rgba(0,0,0,0.12);
+}
+
+/* SECTION ICON */
+
+.section-icon {
+    width: 85px;
+    height: 85px;
+    min-width: 85px;
+
+    background: #0757b8;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    font-size: 38px;
+}
+
+/* SECTION CONTENT */
+
+.section-content {
+    flex: 1;
+}
+
+.section-content h2 {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.section-content p,
+.section-content li {
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+.section-content ul {
+    padding-left: 35px;
+}
+
+.section-content li::marker {
+    color: #0757b8;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0b2449;
+    color: white;
+
+    margin-top: 25px;
+    padding: 20px 45px;
+
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer p {
+    font-size: 22px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.footer i {
+    margin-right: 12px;
+}
+
+.footer-line {
+    height: 2px;
+    background: white;
+    flex: 1;
+}
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .header {
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .profile-photo {
+        width: 160px;
+        height: 160px;
+    }
+
+    .header-content {
+        padding-left: 25px;
+    }
+
+    .header-content h1 {
+        font-size: 45px;
+    }
+
+    .header-content p {
+        font-size: 19px;
+    }
+
+    .social-icons {
+        gap: 10px;
+    }
+
+    .social-icons a {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    .section-content h2 {
+        font-size: 32px;
+    }
+
+    .section-content p,
+    .section-content li {
+        font-size: 19px;
+    }
+
+}
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    /* HEADER */
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+        gap: 15px;
+    }
+
+    .profile-photo {
+        width: 135px;
+        height: 135px;
+    }
+
+    .header-content {
+        border-left: none;
+        border-top: 2px solid white;
+        padding: 15px 0 0;
+        width: 100%;
+    }
+
+    .header-content h1 {
+        font-size: 35px;
+    }
+
+    .header-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .separator {
+        margin: 0 5px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    /* RESUME SECTIONS */
+
+    .resume-section {
+        padding: 20px 15px;
+        gap: 15px;
+        align-items: flex-start;
+        margin-top: 15px;
+    }
+
+    .section-icon {
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+        font-size: 22px;
+    }
+
+    .section-content h2 {
+        font-size: 24px;
+    }
+
+    .section-content p,
+    .section-content li {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .section-content ul {
+        padding-left: 20px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 15px;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .footer p {
+        font-size: 13px;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .footer-line {
+        min-width: 10px;
+    }
+
+}
+
+/* =================================
+   SMALL MOBILE RESPONSIVE
+================================= */
+
+@media screen and (max-width: 380px) {
+
+    .header-content h1 {
+        font-size: 29px;
+    }
+
+    .header-content p {
+        font-size: 13px;
+    }
+
+    .resume-section {
+        gap: 10px;
+        padding: 15px 10px;
+    }
+
+    .section-icon {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        font-size: 18px;
+    }
+
+    .section-content h2 {
+        font-size: 21px;
+    }
+
+    .section-content p,
+    .section-content li {
+        font-size: 13px;
+    }
+
+}
