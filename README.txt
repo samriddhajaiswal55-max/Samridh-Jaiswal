@@ -1,0 +1,1 @@
+MyProduct landing page\n\nOpen index.html in a browser. Keep the images folder beside index.html and styles.css.\nEdit the text in index.html and colours/layout in styles.css.\n
